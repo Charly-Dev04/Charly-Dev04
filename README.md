@@ -1,15 +1,13 @@
 <div align="center">
   <h1>Hola, soy Carlos Olaya Gutiérrez 👋</h1>
-  <h3>Ingeniero en Desarrollo y Gestión de Software (en curso) | TSU Titulado con Cédula Profesional</h3>
+  <h3>Ingeniero en Desarrollo y Gestión de Software | TSU en Desarrollo de Software Multiplataforma</h3>
   <p>
     <b>Full-Stack Developer & Co-Founder en <a href="https://www.gridmx.net/">Grid.mx</a></b> • Tehuacán, Puebla, México 🇲🇽
   </p>
   <p>
-    <a href="https://www.gridmx.net/"><img src="https://img.shields.io/badge/Portafolio_&_Agencia-gridmx.net-1D4ED8?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Grid.mx" /></a>
-    <a href="https://www.instagram.com/gridmx_/"><img src="https://img.shields.io/badge/IG_Grid.mx-@gridmx__-0F172A?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Grid.mx" /></a>
-    <a href="https://www.instagram.com/charly_olagtz/"><img src="https://img.shields.io/badge/IG_Personal-@charly__olagtz-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Personal" /></a>
-    <a href="mailto:col2804040204@gmail.com"><img src="https://img.shields.io/badge/Contacto-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://wa.me/522382032306"><img src="https://img.shields.io/badge/WhatsApp-238_203_2306-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+    <a href="https://carlosolaya.dev"><img src="https://img.shields.io/badge/Portafolio-carlosolaya.dev-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio" /></a>
+    <a href="https://www.gridmx.net/"><img src="https://img.shields.io/badge/Emprendimiento-gridmx.net-1D4ED8?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Grid.mx" /></a>
+    <a href="mailto:carlosolaya.dev@gmail.com"><img src="https://img.shields.io/badge/Contacto-carlosolaya.dev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
 </div>
 
@@ -37,6 +35,7 @@ Soy desarrollador **Full-Stack** enfocado en construir software comercial que re
 
 #### Backend, Desktop, Base de Datos & Cloud
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Tauri](https://img.shields.io/badge/Tauri_Desktop-FFC131?style=flat-square&logo=tauri&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite_Offline-003B57?style=flat-square&logo=sqlite&logoColor=white)
@@ -59,6 +58,7 @@ Soy desarrollador **Full-Stack** enfocado en construir software comercial que re
 | **ERP & Portal de Clientes OLT** *(Producción)* | `TypeScript` `Web App` `SQL` | Plataforma integral de automatización logística para **Operador Logístico Tehuacán**: gestión de operaciones, gastos, órdenes de servicio y portal de clientes para consulta de estados de cuenta, adeudos y facturación. |
 | **[punto-de-venta-grid](https://github.com/CharlyLP04/punto-de-venta-grid)** | `TypeScript` `React` `Tauri` `SQLite` | Sistema POS de escritorio **100% Offline-First** para comercios y abarroteras: soporte multicaja, tickets simultáneos, control de créditos/fiado, valuación de inventario y cortes de caja. |
 | **[auditor-inventario-eleventa](https://github.com/CharlyLP04/auditor-inventario-eleventa)** | `TypeScript` `LAN Sync` `QR/Barcode` | Sistema de auditoría de inventario físico mediante código de barras que conecta PC y múltiples celulares vía QR en red local para conteo simultáneo en tiempo real. |
+| **[AI-Support-Engine](https://github.com/CharlyLP04/AI-Support-Engine)** | `Python` `AI` `Automation` | Motor inteligente de soporte y automatización asistido por IA. |
 | **[FastFood_OS](https://github.com/CharlyLP04/FastFood_OS)** | `JavaScript` `SaaS` `Web` | Plataforma SaaS para gestión de pedidos, comandas y control operativo en restaurantes de comida rápida. |
 | **[Calculadora-de-gastos](https://github.com/CharlyLP04/Calculadora-de-gastos)** | `TypeScript` `Offline-First` `Mobile` | Aplicación móvil de gestión de gastos y finanzas personales con funcionamiento 100% sin conexión a internet. |
 | **[UrbanPulse](https://github.com/CharlyLP04/UrbanPulse)** | `TypeScript` `Full-Stack` | Sistema de gestión de servicios municipales y plataforma de seguimiento de reportes ciudadanos. |
