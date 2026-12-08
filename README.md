@@ -39,6 +39,7 @@ Soy desarrollador **Full-Stack** enfocado en construir software comercial que re
 #### Backend, Desktop, Base de Datos & Cloud
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Tauri](https://img.shields.io/badge/Tauri_Desktop-FFC131?style=flat-square&logo=tauri&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite_Offline-003B57?style=flat-square&logo=sqlite&logoColor=white)
