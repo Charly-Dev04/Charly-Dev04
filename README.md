@@ -5,7 +5,7 @@
     <b>Full-Stack Developer & Co-Founder en <a href="https://www.gridmx.net/">Grid.mx</a></b> • Tehuacán, Puebla, México 🇲🇽
   </p>
   <p>
-    <img src="https://komarev.com/ghpvc/?username=CharlyLP04&label=Visitas&color=1D4ED8&style=for-the-badge" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=Charly-Dev04&label=Visitas&color=1D4ED8&style=for-the-badge" alt="Profile Views" />
   </p>
   <p>
     <a href="https://www.gridmx.net/"><img src="https://img.shields.io/badge/Portafolio_&_Agencia-gridmx.net-1D4ED8?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Grid.mx" /></a>
@@ -31,18 +31,18 @@ Desarrollador **Full-Stack** enfocado en construir software comercial que resuel
 ### 📊 Estadísticas & Actividad en GitHub
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CharlyLP04&theme=tokyonight" alt="Profile Details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Charly-Dev04&theme=tokyonight" alt="Profile Details" />
   <p align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CharlyLP04&theme=tokyonight" alt="GitHub Stats" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=CharlyLP04&theme=tokyonight" alt="Top Languages" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Charly-Dev04&theme=tokyonight" alt="GitHub Stats" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Charly-Dev04&theme=tokyonight" alt="Top Languages" />
   </p>
   <p align="center">
-    <img src="https://streak-stats.demolab.com?user=CharlyLP04&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+    <img src="https://streak-stats.demolab.com?user=Charly-Dev04&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   </p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CharlyLP04/CharlyLP04/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CharlyLP04/CharlyLP04/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/CharlyLP04/CharlyLP04/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Charly-Dev04/Charly-Dev04/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Charly-Dev04/Charly-Dev04/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Charly-Dev04/Charly-Dev04/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
 
@@ -86,10 +86,10 @@ Desarrollador **Full-Stack** enfocado en construir software comercial que resuel
 | Proyecto | Tecnologías | Descripción |
 | :--- | :--- | :--- |
 | **ERP & Portal de Clientes OLT** *(Producción)* | `TypeScript` `Web App` `SQL` | Plataforma integral de automatización logística para **Operador Logístico Tehuacán**: gestión de operaciones, gastos, órdenes de servicio y portal de clientes para consulta de adeudos y facturación. |
-| **[grid-os](https://github.com/CharlyLP04/grid-os)** ([Live Demo](https://grid-os-ashy.vercel.app)) | `Next.js 16` `React 19` `Supabase` | Plataforma operativa web y ecosistema digital de **Grid.mx** desplegada en producción en Vercel. |
-| **[punto-de-venta-grid](https://github.com/CharlyLP04/punto-de-venta-grid)** | `TypeScript` `React` `Tauri` `SQLite` | Sistema POS de escritorio **100% Offline-First** para comercios: multicaja, tickets simultáneos, créditos/fiado, valuación de inventario y cortes de caja. |
-| **[auditor-inventario-eleventa](https://github.com/CharlyLP04/auditor-inventario-eleventa)** | `TypeScript` `LAN Sync` `QR/Barcode` | Auditor de inventario físico por código de barras que sincroniza PC y múltiples celulares mediante QR en red local para conteo simultáneo en tiempo real. |
-| **[AI-Support-Engine](https://github.com/CharlyLP04/AI-Support-Engine)** | `Python` `AI Agents` `LLM` | Motor híbrido de clasificación de tickets de soporte: reglas deterministas + generación inteligente mediante agente LLM local. |
-| **[sql-reviewer-skill](https://github.com/CharlyLP04/sql-reviewer-skill)** | `Python` `SQL` `Red Team` | Skill determinista `v1.1.0` validada contra Red Team para auditoría técnica automatizada de sentencias SQL con clasificación por severidad. |
-| **[Calculadora-de-gastos](https://github.com/CharlyLP04/Calculadora-de-gastos)** | `TypeScript` `Offline-First` `Mobile` | Aplicación móvil para gestión de gastos y finanzas personales con persistencia local 100% sin internet. |
-| **[practica-manejo-scripts-cicd](https://github.com/CharlyLP04/practica-manejo-scripts-cicd)** | `GitHub Actions` `Docker` `CI/CD` | Pipeline automatizado de integración y despliegue continuo (CI/CD) con contenedores Docker hacia Render / Vercel. |
+| **[grid-os](https://github.com/Charly-Dev04/grid-os)** ([Live Demo](https://grid-os-ashy.vercel.app)) | `Next.js 16` `React 19` `Supabase` | Plataforma operativa web y ecosistema digital de **Grid.mx** desplegada en producción en Vercel. |
+| **[punto-de-venta-grid](https://github.com/Charly-Dev04/punto-de-venta-grid)** | `TypeScript` `React` `Tauri` `SQLite` | Sistema POS de escritorio **100% Offline-First** para comercios: multicaja, tickets simultáneos, créditos/fiado, valuación de inventario y cortes de caja. |
+| **[auditor-inventario-eleventa](https://github.com/Charly-Dev04/auditor-inventario-eleventa)** | `TypeScript` `LAN Sync` `QR/Barcode` | Auditor de inventario físico por código de barras que sincroniza PC y múltiples celulares mediante QR en red local para conteo simultáneo en tiempo real. |
+| **[AI-Support-Engine](https://github.com/Charly-Dev04/AI-Support-Engine)** | `Python` `AI Agents` `LLM` | Motor híbrido de clasificación de tickets de soporte: reglas deterministas + generación inteligente mediante agente LLM local. |
+| **[sql-reviewer-skill](https://github.com/Charly-Dev04/sql-reviewer-skill)** | `Python` `SQL` `Red Team` | Skill determinista `v1.1.0` validada contra Red Team para auditoría técnica automatizada de sentencias SQL con clasificación por severidad. |
+| **[Calculadora-de-gastos](https://github.com/Charly-Dev04/Calculadora-de-gastos)** | `TypeScript` `Offline-First` `Mobile` | Aplicación móvil para gestión de gastos y finanzas personales con persistencia local 100% sin internet. |
+| **[practica-manejo-scripts-cicd](https://github.com/Charly-Dev04/practica-manejo-scripts-cicd)** | `GitHub Actions` `Docker` `CI/CD` | Pipeline automatizado de integración y despliegue continuo (CI/CD) con contenedores Docker hacia Render / Vercel. |
